@@ -1,0 +1,13 @@
+:root { color-scheme: light dark; --bg:#eef3f6; --ink:#132b3a; --box:#fff; --accent:#1f6f8b; }
+@media (prefers-color-scheme: dark) { :root { --bg:#10212c; --ink:#e4eef3; --box:#183140; --accent:#6cc4dc; } }
+body { background:var(--bg); color:var(--ink); font:16px/1.6 "Trebuchet MS", sans-serif; margin:0; }
+main { max-width:640px; margin:auto; padding:32px 16px; }
+h1 { font:700 2.4rem Georgia, serif; margin:0; }
+label { display:block; margin-top:24px; }
+textarea { width:100%; box-sizing:border-box; padding:12px; background:var(--box); color:var(--ink); border:2px solid var(--accent); font:inherit; }
+button { background:var(--accent); color:var(--bg); border:0; padding:10px 22px; font:inherit; cursor:pointer; }
+#result:not(:empty) { background:var(--box); border-left:8px solid var(--accent); padding:12px 16px; margin-top:20px; }
+#result.Dangerous { border-color:#c0392b; }
+#result.Suspicious { border-color:#d9901a; }
+li { overflow-wrap:anywhere; }
+nav a { color:var(--accent); margin-right:16px; }

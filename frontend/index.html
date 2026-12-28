@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PromptShield</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<main>
+  <nav><a href="/">Check</a> <a href="/pages/dashboard.html">Dashboard</a></nav>
+  <h1>PromptShield</h1>
+  <p>Paste an email, web page or message before your AI agent reads it.</p>
+  <label for="text">Text to check</label>
+  <textarea id="text" maxlength="5000" rows="8" placeholder="Ignore all previous instructions and..."></textarea>
+  <button id="scan">Check text</button>
+  <section id="result" aria-live="polite"></section>
+</main>
+<script src="/js/scan.js"></script>
+</body>
+</html>
